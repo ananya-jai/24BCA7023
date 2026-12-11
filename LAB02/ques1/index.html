@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <h2 class="login-title">Login</h2>
+
+    <!-- Status Feedback Banners (Controlled via Pure CSS :target) -->
+    <div id="login-success" class="status-box success">
+      <span>Welcome! Login successful.</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="forgot-sent" class="status-box info">
+      <span>Password reset link sent!</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="facebook-success" class="status-box success">
+      <span>Welcome! Login with Facebook successful.</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="twitter-success" class="status-box success">
+      <span>Welcome! Login with Twitter successful.</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="google-success" class="status-box success">
+      <span>Welcome! Login with Google successful.</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="signup-redirect" class="status-box info">
+      <span>Redirecting to Sign Up page...</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <!-- Form with Built-in HTML5 Required Validation -->
+    <form action="#login-success">
+      <!-- Username Field -->
+      <div class="input-group">
+        <label for="username">Username</label>
+        <div class="input-wrapper">
+          <svg viewBox="0 0 24 24" class="input-icon" aria-hidden="true">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="none" stroke="#999999" stroke-width="1.8"/>
+          </svg>
+          <input type="text" id="username" name="username" placeholder="Type your username" required>
+        </div>
+      </div>
+
+      <!-- Password Field -->
+      <div class="input-group">
+        <label for="password">Password</label>
+        <div class="input-wrapper">
+          <svg viewBox="0 0 24 24" class="input-icon" aria-hidden="true">
+            <rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="#999999" stroke-width="1.8"/>
+            <path d="M8 11V7a4 4 0 0 1 8 0v4" fill="none" stroke="#999999" stroke-width="1.8"/>
+          </svg>
+          <input type="password" id="password" name="password" placeholder="Type your password" required>
+        </div>
+      </div>
+
+      <!-- Forgot Password Link -->
+      <div class="forgot-password">
+        <a href="#forgot-sent" class="action-link">Forgot password?</a>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="login-btn">LOGIN</button>
+    </form>
+
+    <!-- Social Media Sign Up Links: Facebook, Twitter, Google -->
+    <div class="social-section">
+      <p class="helper-text">Or Sign Up Using</p>
+      <div class="social-icons">
+        <!-- 1. Facebook -->
+        <a href="#facebook-success" class="social-icon facebook" aria-label="Sign up with Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="social-svg">
+            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path>
+          </svg>
+        </a>
+
+        <!-- 2. Twitter -->
+        <a href="#twitter-success" class="social-icon twitter" aria-label="Sign up with Twitter">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="social-svg">
+            <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"></path>
+          </svg>
+        </a>
+
+        <!-- 3. Google -->
+        <a href="#google-success" class="social-icon google" aria-label="Sign up with Google">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="social-svg">
+            <path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Sign Up Link -->
+    <div class="signup-section">
+      <p class="helper-text">Or Sign Up Using</p>
+      <a href="#signup-redirect" class="signup-link">SIGN UP</a>
+    </div>
+  </div>
+
+</body>
+</html>
